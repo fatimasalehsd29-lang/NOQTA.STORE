@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NOQTA | نُقطة - Where Every Event Begins</title>
+  <meta name="description" content="NOQTA | نُقطة - Where Every Event Begins. للتواصل: nu8ta.26@gmail.com | @nu8ta.identity" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -48,3 +49,1090 @@
       border-bottom: 1px solid var(--gold);
       position: sticky;
       top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand h1 {
+      font-size: 1.7rem;
+      color: var(--gold);
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      font-size: 0.85rem;
+      color: var(--ivory);
+      opacity: 0.85;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--ivory);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--burgundy) 0%, var(--burgundy-dark) 100%);
+      color: var(--ivory);
+      text-align: center;
+      padding: 80px 20px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 25px;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    .btn-gold {
+      display: inline-block;
+      background-color: var(--gold);
+      color: var(--burgundy-dark);
+      padding: 12px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.3s;
+    }
+
+    .btn-gold:hover {
+      opacity: 0.9;
+    }
+
+    /* Sections General */
+    section {
+      max-width: 1050px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      color: var(--burgundy);
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 35px;
+      font-size: 0.95rem;
+    }
+
+    /* Gallery Section */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-card {
+      background: var(--ivory-light);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+      background-color: #e8dfd5;
+    }
+
+    .gallery-card .caption {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .gallery-card h3 {
+      color: var(--burgundy);
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+    }
+
+    .gallery-card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Order Form & Reviews Section */
+    .card-box {
+      background: var(--ivory-light);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 30px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--burgundy);
+      font-weight: 500;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--burgundy);
+    }
+
+    .btn-burgundy {
+      width: 100%;
+      background-color: var(--burgundy);
+      color: var(--ivory);
+      padding: 13px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn-burgundy:hover {
+      background-color: var(--burgundy-dark);
+    }
+
+    /* Orders & Reviews Lists */
+    .orders-list, .reviews-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 25px;
+    }
+
+    .order-card, .review-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .review-author {
+      color: var(--burgundy);
+      font-weight: 700;
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--burgundy-dark);
+      color: var(--ivory);
+      text-align: center;
+      padding: 45px 20px;
+      margin-top: 60px;
+      border-top: 2px solid var(--gold);
+    }
+
+    footer h3 {
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
+    .social-links a {
+      color: var(--ivory);
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: all 0.3s;
+      direction: ltr;
+    }
+
+    .social-links a:hover {
+      background-color: var(--gold);
+      color: var(--burgundy-dark);
+    }
+
+    .copyright {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body data-email="nu8ta.26@gmail.com">
+
+  <!-- الهيدر -->
+  <header>
+    <div class="brand">
+      <h1 class="en-font">NOQTA | نُقطة</h1>
+      <span class="en-font">Where Every Event Begins</span>
+    </div>
+    <nav>
+      <a href="#gallery">أعمالنا</a>
+      <a href="#order">اطلب الآن</a>
+      <a href="#reviews">آراء العملاء</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- الواجهة الرئيسية -->
+  <div class="hero">
+    <h2 class="en-font">NOQTA — نُقطة</h2>
+    <p>نُصمّم ونُنفّذ هوية مناسباتكم وتفاصيلها الفريدة بأسلوب يجمع بين الفخامة والبساطة، لتبدأ كل مناسبة من نُقطة لا تُنسى.</p>
+    <a href="#order" class="btn-gold">ابدأ طلبك الآن</a>
+  </div>
+
+  <!-- قسم الصور / المعرض -->
+  <section id="gallery">
+    <h2 class="section-title">معرض الصور والأعمال</h2>
+    <p class="section-subtitle">لمحة من تصاميمنا وتنسيقاتنا الخاصة</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <img src="photo1.jpg" alt="تصميم هوية مناسبة 1">
+        <div class="caption">
+          <h3>هوية مناسبات خاصة</h3>
+          <p>تصميم متكامل يعكس طابع مناسبتكم</p>
+        </div>
+      </div>
+
+      <div class="gallery-card">
+        <img src="photo2.jpg" alt="تصميم دعوات وتنسيق 2">
+        <div class="caption">
+          <h3>دعوات وتفاصيل ضيافة</h3>
+          <p>لمسات أنيقة مصممة بعناية</p>
+        </div>
+      </div>
+
+      <div class="gallery-card">
+        <img src="photo3.jpg" alt="توزيعات وهدايا 3">
+        <div class="caption">
+          <h3>توزيعات وهدايا مخصصة</h3>
+          <p>تغليف وتصميم يحمل بصمتكم الخاصة</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الطلب -->
+  <section id="order">
+    <h2 class="section-title">اطلب تصميمك</h2>
+    <p class="section-subtitle">عبّئ تفاصيل طلبك وسيتواصل معك فريق نُقطة</p>
+
+    <div class="card-box">
+      <form id="order-form">
+        <div class="form-group">
+          <label for="client-name">الاسم</label>
+          <input type="text" id="client-name" placeholder="أدخل اسمك" required>
+        </div>
+        <div class="form-group">
+          <label for="client-contact">رقم التواصل أو حساب الإنستقرام</label>
+          <input type="text" id="client-contact" placeholder="مثال: @username أو 05xxxxxxxx" required>
+        </div>
+        <div class="form-group">
+          <label for="order-details">تفاصيل الطلب</label>
+          <textarea id="order-details" rows="3" placeholder="اكتب نوع المناسبة والتفاصيل المطلوبة..." required></textarea>
+        </div>
+        <button type="submit" class="btn-burgundy">إرسال الطلب</button>
+      </form>
+
+      <div id="orders-container" class="orders-list"></div>
+    </div>
+  </section>
+
+  <!-- قسم آراء العملاء -->
+  <section id="reviews">
+    <h2 class="section-title">آراء عملائنا</h2>
+    <p class="section-subtitle">نعتز بثقتكم.. شاركنا تجربتك مع نُقطة</p>
+
+    <div class="card-box">
+      <form id="review-form">
+        <div class="form-group">
+          <label for="reviewer-name">اسمك</label>
+          <input type="text" id="reviewer-name" placeholder="اكتب اسمك" required>
+        </div>
+        <div class="form-group">
+          <label for="reviewer-rating">التقييم</label>
+          <select id="reviewer-rating">
+            <option value="★★★★★">★★★★★ (ممتاز)</option>
+            <option value="★★★★☆">★★★★☆ (جيد جداً)</option>
+            <option value="★★★☆☆">★★★☆☆ (جيد)</option>
+            <option value="★★☆☆☆">★★☆☆☆ (مقبول)</option>
+            <option value="★☆☆☆☆">★☆☆☆☆ (يحتاج تحسين)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="reviewer-comment">رأيك وتجربتك</label>
+          <textarea id="reviewer-comment" rows="3" placeholder="اكتب رأيك هنا ليظهر لبقية العملاء..." required></textarea>
+        </div>
+        <button type="submit" class="btn-burgundy">نشر الرأي</button>
+      </form>
+
+      <div id="reviews-list" class="reviews-list"></div>
+    </div>
+  </section>
+
+  <!-- الفوتر وبيانات التواصل -->
+  <footer id="contact">
+    <h3 class="en-font">NOQTA | نُقطة</h3>
+    <p>تواصلوا معنا عبر حساباتنا الرسمية أو البريد الإلكتروني</p>
+
+    <div class="social-links">
+      <a href="https://instagram.com/nu8ta.identity" target="_blank" rel="noopener">
+        Instagram: @nu8ta.identity
+      </a>
+      <a href="https://tiktok.com/@nu8ta.identity" target="_blank" rel="noopener">
+        TikTok: @nu8ta.identity
+      </a>
+      <a id="email-link" href="mailto:nu8ta.26@gmail.com?email=nu8ta.26@gmail.com">
+        Gmail: nu8ta.26@gmail.com
+      </a>
+    </div>
+
+    <p class="copyright">© 2026 NOQTA Identity. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    // تأكيد إيميل التواصل الجديد في الرابط والهاش عند فتح الصفحة
+    const activeEmail = "nu8ta.26@gmail.com";
+    const emailLink = document.getElementById("email-link");
+    if (emailLink) {
+      emailLink.href = "mailto:" + activeEmail + "?email=" + encodeURIComponent(activeEmail);
+      emailLink.textContent = "Gmail: " + activeEmail;
+    }
+    if (!window.location.hash || window.location.hash.includes("email=")) {
+      history.replaceState(null, "", "#email=" + activeEmail);
+    }
+
+    // 1. إدارة الطلبات
+    const orderForm = document.getElementById('order-form');
+    const ordersContainer = document.getElementById('orders-container');
+    let orders = JSON.parse(localStorage.getItem('noqta_orders')) || [];
+
+    function renderOrders() {
+      if (orders.length === 0) {
+        ordersContainer.innerHTML = '';
+        return;
+      }
+      ordersContainer.innerHTML = '<h4 style="color: var(--burgundy); margin-bottom: 5px;">طلباتك المسجلة:</h4>' +
+        orders.map(ord => `
+          <div class="order-card">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+              <strong style="color: var(--burgundy);">${ord.name}</strong>
+              <span style="font-size: 0.85rem; color: var(--muted);">${ord.date}</span>
+            </div>
+            <p style="font-size: 0.9rem; color: var(--text);">${ord.summary}</p>
+          </div>
+        `).join('');
+    }
+
+    orderForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const newOrder = {
+        name: document.getElementById('client-name').value.trim(),
+        contact: document.getElementById('client-contact').value.trim(),
+        summary: document.getElementById('order-details').value.trim(),
+        date: new Date().toLocaleDateString('ar-SA')
+      };
+      orders.unshift(newOrder);
+      localStorage.setItem('noqta_orders', JSON.stringify(orders));
+      e.target.reset();
+      alert('وصلنا طلبك، وسيتواصل معك فريق نُقطة قريباً.');
+      renderOrders();
+    });
+
+    // 2. إدارة آراء العملاء
+    const reviewForm = document.getElementById('review-form');
+    const reviewsList = document.getElementById('reviews-list');
+
+    const defaultReviews = [
+      {
+        name: "سارة",
+        rating: "★★★★★",
+        comment: "تعامل راقٍ وتصاميم تفتح النفس، كل التفاصيل كانت مرتبة ومميزة!"
+      },
+      {
+        name: "نورة",
+        rating: "★★★★★",
+        comment: "أبدعتوا في تصميم هوية المناسبة، الكل سأل عنها. شكراً نُقطة."
+      }
+    ];
+
+    let reviews = JSON.parse(localStorage.getItem('noqta_reviews')) || defaultReviews;
+
+    function renderReviews() {
+      reviewsList.innerHTML = reviews.map(rev => `
+        <div class="review-card">
+          <div class="review-header">
+            <span class="review-author">${rev.name}</span>
+            <span class="review-stars">${rev.rating}</span>
+          </div>
+          <p style="color: var(--text); font-size: 0.95rem;">${rev.comment}</p>
+        </div>
+      `).join('');
+    }
+
+    reviewForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const newReview = {
+        name: document.getElementById('reviewer-name').value.trim(),
+        rating: document.getElementById('reviewer-rating').value,
+        comment: document.getElementById('reviewer-comment').value.trim()
+      };
+      reviews.unshift(newReview);
+      localStorage.setItem('noqta_reviews', JSON.stringify(reviews));
+      e.target.reset();
+      renderReviews();
+    });
+
+    // تشغيل العرض عند فتح الصفحة
+    renderOrders();
+    renderReviews();
+  </script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOQTA | نُقطة - Where Every Event Begins</title>
+  <meta name="description" content="NOQTA | نُقطة - Where Every Event Begins. للتواصل: nu8ta.26@gmail.com | @nu8ta.identity" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --burgundy: #542035;
+      --burgundy-dark: #3e1727;
+      --gold: #C5A875;
+      --ivory: #F5F0E9;
+      --ivory-light: #FAF8F5;
+      --text: #2C2C2C;
+      --charcoal: #292526;
+      --muted: #6E6567;
+      --border: rgba(197, 168, 117, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      background-color: var(--ivory);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .en-font {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--burgundy);
+      color: var(--ivory);
+      padding: 20px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand h1 {
+      font-size: 1.7rem;
+      color: var(--gold);
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      font-size: 0.85rem;
+      color: var(--ivory);
+      opacity: 0.85;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--ivory);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--burgundy) 0%, var(--burgundy-dark) 100%);
+      color: var(--ivory);
+      text-align: center;
+      padding: 80px 20px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 25px;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    .btn-gold {
+      display: inline-block;
+      background-color: var(--gold);
+      color: var(--burgundy-dark);
+      padding: 12px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.3s;
+    }
+
+    .btn-gold:hover {
+      opacity: 0.9;
+    }
+
+    /* Sections General */
+    section {
+      max-width: 1050px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      color: var(--burgundy);
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 35px;
+      font-size: 0.95rem;
+    }
+
+    /* Gallery Section */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-card {
+      background: var(--ivory-light);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+      background-color: #e8dfd5;
+    }
+
+    .gallery-card .caption {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .gallery-card h3 {
+      color: var(--burgundy);
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+    }
+
+    .gallery-card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Order Form & Reviews Section */
+    .card-box {
+      background: var(--ivory-light);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 30px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--burgundy);
+      font-weight: 500;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: #fff;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--burgundy);
+    }
+
+    .btn-burgundy {
+      width: 100%;
+      background-color: var(--burgundy);
+      color: var(--ivory);
+      padding: 13px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn-burgundy:hover {
+      background-color: var(--burgundy-dark);
+    }
+
+    /* Orders & Reviews Lists */
+    .orders-list, .reviews-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 25px;
+    }
+
+    .order-card, .review-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .review-author {
+      color: var(--burgundy);
+      font-weight: 700;
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--burgundy-dark);
+      color: var(--ivory);
+      text-align: center;
+      padding: 45px 20px;
+      margin-top: 60px;
+      border-top: 2px solid var(--gold);
+    }
+
+    footer h3 {
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
+    .social-links a {
+      color: var(--ivory);
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: all 0.3s;
+      direction: ltr;
+    }
+
+    .social-links a:hover {
+      background-color: var(--gold);
+      color: var(--burgundy-dark);
+    }
+
+    .copyright {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body data-email="nu8ta.26@gmail.com">
+
+  <!-- الهيدر -->
+  <header>
+    <div class="brand">
+      <h1 class="en-font">NOQTA | نُقطة</h1>
+      <span class="en-font">Where Every Event Begins</span>
+    </div>
+    <nav>
+      <a href="#gallery">أعمالنا</a>
+      <a href="#order">اطلب الآن</a>
+      <a href="#reviews">آراء العملاء</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- الواجهة الرئيسية -->
+  <div class="hero">
+    <h2 class="en-font">NOQTA — نُقطة</h2>
+    <p>نُصمّم ونُنفّذ هوية مناسباتكم وتفاصيلها الفريدة بأسلوب يجمع بين الفخامة والبساطة، لتبدأ كل مناسبة من نُقطة لا تُنسى.</p>
+    <a href="#order" class="btn-gold">ابدأ طلبك الآن</a>
+  </div>
+
+  <!-- قسم الصور / المعرض -->
+  <section id="gallery">
+    <h2 class="section-title">معرض الصور والأعمال</h2>
+    <p class="section-subtitle">لمحة من تصاميمنا وتنسيقاتنا الخاصة</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <img src="photo1.jpg" alt="تصميم هوية مناسبة 1">
+        <div class="caption">
+          <h3>هوية مناسبات خاصة</h3>
+          <p>تصميم متكامل يعكس طابع مناسبتكم</p>
+        </div>
+      </div>
+
+      <div class="gallery-card">
+        <img src="photo2.jpg" alt="تصميم دعوات وتنسيق 2">
+        <div class="caption">
+          <h3>دعوات وتفاصيل ضيافة</h3>
+          <p>لمسات أنيقة مصممة بعناية</p>
+        </div>
+      </div>
+
+      <div class="gallery-card">
+        <img src="photo3.jpg" alt="توزيعات وهدايا 3">
+        <div class="caption">
+          <h3>توزيعات وهدايا مخصصة</h3>
+          <p>تغليف وتصميم يحمل بصمتكم الخاصة</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الطلب -->
+  <section id="order">
+    <h2 class="section-title">اطلب تصميمك</h2>
+    <p class="section-subtitle">عبّئ تفاصيل طلبك وسيتواصل معك فريق نُقطة</p>
+
+    <div class="card-box">
+      <form id="order-form">
+        <div class="form-group">
+          <label for="client-name">الاسم</label>
+          <input type="text" id="client-name" placeholder="أدخل اسمك" required>
+        </div>
+        <div class="form-group">
+          <label for="client-contact">رقم التواصل أو حساب الإنستقرام</label>
+          <input type="text" id="client-contact" placeholder="مثال: @username أو 05xxxxxxxx" required>
+        </div>
+        <div class="form-group">
+          <label for="order-details">تفاصيل الطلب</label>
+          <textarea id="order-details" rows="3" placeholder="اكتب نوع المناسبة والتفاصيل المطلوبة..." required></textarea>
+        </div>
+        <button type="submit" class="btn-burgundy">إرسال الطلب</button>
+      </form>
+
+      <div id="orders-container" class="orders-list"></div>
+    </div>
+  </section>
+
+  <!-- قسم آراء العملاء -->
+  <section id="reviews">
+    <h2 class="section-title">آراء عملائنا</h2>
+    <p class="section-subtitle">نعتز بثقتكم.. شاركنا تجربتك مع نُقطة</p>
+
+    <div class="card-box">
+      <form id="review-form">
+        <div class="form-group">
+          <label for="reviewer-name">اسمك</label>
+          <input type="text" id="reviewer-name" placeholder="اكتب اسمك" required>
+        </div>
+        <div class="form-group">
+          <label for="reviewer-rating">التقييم</label>
+          <select id="reviewer-rating">
+            <option value="★★★★★">★★★★★ (ممتاز)</option>
+            <option value="★★★★☆">★★★★☆ (جيد جداً)</option>
+            <option value="★★★☆☆">★★★☆☆ (جيد)</option>
+            <option value="★★☆☆☆">★★☆☆☆ (مقبول)</option>
+            <option value="★☆☆☆☆">★☆☆☆☆ (يحتاج تحسين)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="reviewer-comment">رأيك وتجربتك</label>
+          <textarea id="reviewer-comment" rows="3" placeholder="اكتب رأيك هنا ليظهر لبقية العملاء..." required></textarea>
+        </div>
+        <button type="submit" class="btn-burgundy">نشر الرأي</button>
+      </form>
+
+      <div id="reviews-list" class="reviews-list"></div>
+    </div>
+  </section>
+
+  <!-- الفوتر وبيانات التواصل -->
+  <footer id="contact">
+    <h3 class="en-font">NOQTA | نُقطة</h3>
+    <p>تواصلوا معنا عبر حساباتنا الرسمية أو البريد الإلكتروني</p>
+
+    <div class="social-links">
+      <a href="https://instagram.com/nu8ta.identity" target="_blank" rel="noopener">
+        Instagram: @nu8ta.identity
+      </a>
+      <a href="https://tiktok.com/@nu8ta.identity" target="_blank" rel="noopener">
+        TikTok: @nu8ta.identity
+      </a>
+      <a id="email-link" href="mailto:nu8ta.26@gmail.com?email=nu8ta.26@gmail.com">
+        Gmail: nu8ta.26@gmail.com
+      </a>
+    </div>
+
+    <p class="copyright">© 2026 NOQTA Identity. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script>
+    // تأكيد إيميل التواصل الجديد في الرابط والهاش عند فتح الصفحة
+    const activeEmail = "nu8ta.26@gmail.com";
+    const emailLink = document.getElementById("email-link");
+    if (emailLink) {
+      emailLink.href = "mailto:" + activeEmail + "?email=" + encodeURIComponent(activeEmail);
+      emailLink.textContent = "Gmail: " + activeEmail;
+    }
+    if (!window.location.hash || window.location.hash.includes("email=")) {
+      history.replaceState(null, "", "#email=" + activeEmail);
+    }
+
+    // 1. إدارة الطلبات
+    const orderForm = document.getElementById('order-form');
+    const ordersContainer = document.getElementById('orders-container');
+    let orders = JSON.parse(localStorage.getItem('noqta_orders')) || [];
+
+    function renderOrders() {
+      if (orders.length === 0) {
+        ordersContainer.innerHTML = '';
+        return;
+      }
+      ordersContainer.innerHTML = '<h4 style="color: var(--burgundy); margin-bottom: 5px;">طلباتك المسجلة:</h4>' +
+        orders.map(ord => `
+          <div class="order-card">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+              <strong style="color: var(--burgundy);">${ord.name}</strong>
+              <span style="font-size: 0.85rem; color: var(--muted);">${ord.date}</span>
+            </div>
+            <p style="font-size: 0.9rem; color: var(--text);">${ord.summary}</p>
+          </div>
+        `).join('');
+    }
+
+    orderForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const newOrder = {
+        name: document.getElementById('client-name').value.trim(),
+        contact: document.getElementById('client-contact').value.trim(),
+        summary: document.getElementById('order-details').value.trim(),
+        date: new Date().toLocaleDateString('ar-SA')
+      };
+      orders.unshift(newOrder);
+      localStorage.setItem('noqta_orders', JSON.stringify(orders));
+      e.target.reset();
+      alert('وصلنا طلبك، وسيتواصل معك فريق نُقطة قريباً.');
+      renderOrders();
+    });
+
+    // 2. إدارة آراء العملاء
+    const reviewForm = document.getElementById('review-form');
+    const reviewsList = document.getElementById('reviews-list');
+
+    const defaultReviews = [
+      {
+        name: "سارة",
+        rating: "★★★★★",
+        comment: "تعامل راقٍ وتصاميم تفتح النفس، كل التفاصيل كانت مرتبة ومميزة!"
+      },
+      {
+        name: "نورة",
+        rating: "★★★★★",
+        comment: "أبدعتوا في تصميم هوية المناسبة، الكل سأل عنها. شكراً نُقطة."
+      }
+    ];
+
+    let reviews = JSON.parse(localStorage.getItem('noqta_reviews')) || defaultReviews;
+
+    function renderReviews() {
+      reviewsList.innerHTML = reviews.map(rev => `
+        <div class="review-card">
+          <div class="review-header">
+            <span class="review-author">${rev.name}</span>
+            <span class="review-stars">${rev.rating}</span>
+          </div>
+          <p style="color: var(--text); font-size: 0.95rem;">${rev.comment}</p>
+        </div>
+      `).join('');
+    }
+
+    reviewForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const newReview = {
+        name: document.getElementById('reviewer-name').value.trim(),
+        rating: document.getElementById('reviewer-rating').value,
+        comment: document.getElementById('reviewer-comment').value.trim()
+      };
+      reviews.unshift(newReview);
+      localStorage.setItem('noqta_reviews', JSON.stringify(reviews));
+      e.target.reset();
+      renderReviews();
+    });
+
+    // تشغيل العرض عند فتح الصفحة
+    renderOrders();
+    renderReviews();
+  </script>
+
+</body>
+</html>
